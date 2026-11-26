@@ -19,7 +19,7 @@ I'm a Java Full Stack Developer focused on developing and maintaining enterprise
 
 I also work on frontend development and API integration using React. I enjoy building dependable services, solving application issues, and collaborating with cross-functional teams to deliver quality software.
 
-- **Professional experience:** <!-- EXPERIENCE_START -->2 years, 1 month, 23 days<!-- EXPERIENCE_END -->
+- **Professional experience:** <!-- EXPERIENCE_START -->2.1+ years<!-- EXPERIENCE_END -->
 - **Primary focus:** Java backend development and Spring Boot microservices
 - **Frontend:** React and API integration
 - **Messaging:** Apache Kafka and ActiveMQ
